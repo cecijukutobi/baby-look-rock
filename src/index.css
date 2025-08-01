@@ -1,0 +1,37 @@
+/* Paleta de estilos globales y personalización de Bootstrap */
+:root {
+  --color-rosa-principal: #D8A7B1;
+  --color-negro-texto: #1A1A1A;
+  --color-beige-fondo: #F5F5DC;
+  --color-blanco-neutro: #FFFFFF;
+  --fuente-titulos: 'Montserrat', sans-serif;
+  --fuente-cuerpo: 'Roboto', sans-serif;
+}
+
+body {
+  font-family: var(--fuente-cuerpo);
+  background-color: var(--color-beige-fondo);
+  color: var(--color-negro-texto);
+}
+
+h1, h2, h3, h4, h5, h6 { font-family: var(--fuente-titulos); }
+
+/* Personalización de Notificaciones Toastify */
+.Toastify__toast--success {
+  background-color: #28a745 !important;
+}
+.Toastify__toast--error {
+  background-color: #dc3545 !important;
+}
+
+.carousel-image {
+  max-height: 400px; /* Define una altura máxima para las imágenes */
+  object-fit: cover; /* Asegura que la imagen cubra el espacio sin deformarse */
+  border-radius: 8px; /* Opcional: añade bordes redondeados */
+}
+
+.carousel-caption-background {
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para el texto */
+  border-radius: 8px;
+  padding: 1rem;
+}
